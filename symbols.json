@@ -1,0 +1,13 @@
+{
+  "owner": "system",
+  "apiBaseUrl": "https://api.symbols.app",
+  "projectKey": "symbolstechblog.symbo.ls",
+  "projectId": "69a85011418652668a01ec36",
+  "branch": "main",
+  "key": "projectKey",
+  "version": "1.0.1",
+  "versionId": "69aa16b5418652668a060365",
+  "dir": "./symbols",
+  "useKV": true,
+  "bundler": "parcel"
+}

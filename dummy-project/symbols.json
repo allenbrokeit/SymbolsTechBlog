@@ -1,0 +1,8 @@
+{
+  "key": "dummy-project.symbo.ls",
+  "branch": "main",
+  "version": "1.0.0",
+  "dir": "./symbols",
+  "bundler": "parcel",
+  "packageManager": "npm"
+}

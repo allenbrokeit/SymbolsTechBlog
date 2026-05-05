@@ -1,0 +1,10 @@
+{
+  "apiBaseUrl": "https://api.symbols.app",
+  "projectKey": "symbolstechblog.symbo.ls",
+  "projectId": "69a85011418652668a01ec36",
+  "branch": "main",
+  "runtime": "node",
+  "bundler": "parcel",
+  "packageManager": "npm",
+  "deploy": "symbols"
+}

@@ -1,0 +1,5 @@
+
+> symbols-tech-blog@1.0.0 start
+> smbls start
+
+error: unknown command 'start'

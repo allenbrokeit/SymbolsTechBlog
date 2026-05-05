@@ -1,0 +1,8 @@
+{
+    "servers": {
+        "symbols-mcp": {
+          "command": "symbols-mcp",
+          "args": []
+        }
+    }
+}

@@ -1,0 +1,20 @@
+export default {
+  white: '#ffffff',
+  slate50: '#f8fafc',
+  slate100: '#f1f5f9',
+  slate300: '#cbd5e1',
+  slate400: '#94a3b8',
+  slate500: '#64748b',
+  slate600: '#475569',
+  slate700: '#334155',
+  slate900: '#0f172a',
+  gray100: '#f3f4f6',
+  gray200: '#e5e7eb',
+  gray300: '#d1d5db',
+  indigo100: '#e0e7ff',
+  indigo600: '#4f46e5',
+  indigo700: '#4338ca',
+  indigo900: '#312e81',
+  transparent: 'transparent',
+  currentColor: 'currentColor'
+};

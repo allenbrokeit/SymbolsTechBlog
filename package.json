@@ -1,0 +1,15 @@
+{
+  "name": "symbols-tech-blog",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "parcel index.html -p 1234",
+    "build": "parcel build index.html"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.102.1",
+    "smbls": "3.14.1"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
