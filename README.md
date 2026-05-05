@@ -67,18 +67,6 @@ npm run build
 ```
 The optimized files will be generated in the `dist/` directory.
 
-## Testing
-
-This project uses custom scripts for verification and consistency checks:
-
-- **Verification:**
-  ```bash
-  node check_html.js
-  node check_errors.js
-  ```
-- **Visual Auditing:**
-  Use the `symbols-mcp` audit tools if available in your IDE environment to check for DOMQL compliance.
-
 ## Authors
 
 - **G. Allen Johnson** - [LinkedIn](https://www.linkedin.com/in/g-allen-johnson/)
